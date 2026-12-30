@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#030718">
+<title>Apps — Dear Lumen</title>
+<meta name="description" content="Apps · Little apps for everyday life · Dear Lumen">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/orb.webp" as="image">
+<link rel="preload" href="/assets/lights.webp" as="image">
+<link rel="preload" href="/assets/bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/main.js"></script>
+</head>
+<body class="open lit">
+<div class="scene" id="scene">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <canvas id="machine" aria-hidden="true"></canvas>
+  <div id="targets" role="group" aria-label="Star machine">
+    <button data-key="dial" aria-label="Turn the handle to draw a random star"></button>
+    <button data-key="about" aria-label="Gold star, About Dear Lumen"></button>
+    <button data-key="list" aria-label="Peach star, My Little List!"></button>
+    <button data-key="log" aria-label="Purple star, My Little Log!"></button>
+    <button data-key="support" aria-label="Blue star, Support"></button>
+    <button data-key="privacy" aria-label="Mint star, Privacy Policy"></button>
+    <button data-key="lumen" aria-label="Lumen, the guardian star"></button>
+  </div>
+  <div id="tip" aria-hidden="true"></div>
+</div>
+<header>
+  <a class="logo" href="/" data-go="home" aria-label="Dear Lumen home"><span aria-hidden="true"></span></a>
+  <nav aria-label="Main">
+   <a href="/about/" data-go="about">About</a>
+   <a href="/apps/" data-go="apps">Apps</a>
+   <a href="/support/" data-go="support">Support</a>
+   <a href="/privacy/" data-go="privacy">Privacy</a>
+  </nav>
+</header>
+<main>
+  <h1 id="intro" class="sr">Dear Lumen</h1>
+  <article id="panel" tabindex="-1" aria-labelledby="page-title">
+    <div class="panel-head"><a href="/" data-go="home" class="close" aria-label="Back to the star machine"><svg viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5"/></svg></a></div>
+    <div id="content"><p class="overline">Little apps for everyday life</p><h1 id="page-title">Apps</h1>
+    <a class="feature-link" data-go="list" href="/list/"><span class="mini"></span>My Little List!</a>
+    <a class="feature-link" data-go="log" href="/log/"><span class="mini"></span>My Little Log!</a></div>
+  </article>
+</main>
+<footer>
+  <button id="audio" aria-pressed="false" aria-label="Sound"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="audio-label">Sound off</span></button>
+</footer>
+<div id="orbit" aria-hidden="true" hidden><svg width="19" height="25" viewBox="0 0 20 28" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="1" width="16" height="25" rx="8"/><path d="M10 7v4" stroke-linecap="round"/></svg></div>
+<div id="status" role="status" class="sr"></div>
+<noscript><style>footer,#copy,.scene{display:none}</style></noscript>
+</body></html>
